@@ -1,0 +1,15 @@
+[
+  {
+    "order_id": 1,
+    "meal_name": "Vegan Chili",
+    "delivery": "same-day",
+    "status": "DELIVERED",
+    "ingredients": [
+      "kidney beans",
+      "tomatoes",
+      "onion",
+      "garlic",
+      "chili powder"
+    ]
+  }
+]

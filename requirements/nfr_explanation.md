@@ -1,0 +1,3 @@
+# NFR Explanation (Do not lose order details if the system crashes)
+
+My implementation reduces the risk of losing order details by saving the current list of orders to a JSON file after every important change (placing an order or updating an order status). When the program starts, it loads orders from the same file, so order information survives program restarts and simulates crash recovery. This approach keeps the rest of the prototype simple while still addressing reliability beyond pure in-memory storage during runtime. Limitations: this is not a real database, there is no concurrency handling, and a crash during the exact moment of writing the file could still cause issues. I assume a single user running the program locally for the demo.
